@@ -38,6 +38,7 @@ El estudio contrasta si la demanda de viajeros depende principalmente de factore
 ## Autores
 
 **Luis Enrique Esandi Castro**
+
 **Oliver Isaias Colque Blas**
 
 Proyecto realizado para la asignatura de Estadística — Grado en Ingeniería de Sistemas de Información (UAH).
